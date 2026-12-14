@@ -1,4 +1,19 @@
-Seções do site: foto da equipe, quem somos, mapa, camisa, contato, rodapé com privacidade
-Cores: fundo escuro com verde e azul
-Camisa: deixar claro que é intenção de compra, não venda
-Para o futuro: cópia da solicitação por e-mail
+# Ideais para o site
+
+## Seções
+- Foto da equipe
+- Quem somos
+- Mapa
+- Camisa
+- Contato
+- Radapé com privacidade
+
+## Cores
+- Fundos escuros com verde e azul
+
+## Camisa
+- Deixar claro que é intenção de compra, não venda
+
+## Para o futuro
+- Cópia da solicitação por e-mail
+
